@@ -1,4 +1,4 @@
-# Developer Tools Pro — Issue Tracker
+# Developer Tools Pro - Issue Tracker
 
 > **This repository is not the source code.** Developer Tools Pro is a closed-source app. This repo exists solely as a public issue tracker for bug reports, feature requests, and general feedback.
 
